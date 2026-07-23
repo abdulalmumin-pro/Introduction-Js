@@ -13,3 +13,7 @@ console.log(balance);
 balance -= 100;    // short way
 balance--          //decrease 1
 console.log(++balance); //before increase 1 value after print 
+
+let num5 = 4;
+let squre = num5 ** 2
+console.log(squre);
